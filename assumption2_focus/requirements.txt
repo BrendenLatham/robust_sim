@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+pyarrow>=15
+matplotlib>=3.8
+six>=1.17
+python-dateutil>=2.9
